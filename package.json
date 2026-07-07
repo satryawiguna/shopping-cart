@@ -1,0 +1,13 @@
+{
+  "name": "shopping-cart-monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @shopping/web dev",
+    "build": "pnpm --filter @shopping/web build",
+    "start": "pnpm --filter @shopping/web start",
+    "lint": "pnpm --filter @shopping/web lint"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
